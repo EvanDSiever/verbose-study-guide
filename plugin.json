@@ -1,0 +1,12 @@
+{
+  "name": "verbose-study-guide",
+  "displayName": "Verbose Study Guide",
+  "version": "1.0.0",
+  "repository": "https://github.com/EvanDSiever/verbose-study-guide.git",
+  "description": "Create comprehensive exam-grade and textbook-style PDF study guides using direct everyday-to-technical multi-paragraph prose (without forced analogies or comics), Main-Chapters-Only 2-pass TOC, full-width hardware photos, planar zero-crossing SVG circuits, labeled theoretical curves, verbatim EXAM QUESTION boxes, master formula sheets, landscape pull-out matrices, offline KaTeX, and automatic < 5 MB preview compression.",
+  "suggestedPrompts": [
+    "Build a comprehensive final exam study guide from these lecture slides and past exam PDFs",
+    "Answer these guiding exam questions using direct everyday-to-technical prose, full-width diagrams, and a landscape matrix appendix",
+    "Create an exhaustive course handbook with 2-page device spreads, worked exam solutions, and a master formula sheet"
+  ]
+}
